@@ -1,26 +1,30 @@
 {
-  "name": "backend-dev-course",
+  "name": "backend-dev-course-week-3",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/OfNathanael/hello-js#readme",
-  "bugs": {
-    "url": "https://github.com/OfNathanael/hello-js/issues"
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OfNathanael/hello-js.git"
+    "url": "git+https://github.com/OfNathanael/week_3.git"
   },
-  "license": "ISC",
+  "keywords": [],
   "author": "",
+  "license": "ISC",
   "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node \"./My Project/server.js\"",
-    "dev": "nodemon \"./My Project/server.js\""
+  "bugs": {
+    "url": "https://github.com/OfNathanael/week_3/issues"
   },
+  "homepage": "https://github.com/OfNathanael/week_3#readme",
   "dependencies": {
     "dotenv": "^17.3.1",
     "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
